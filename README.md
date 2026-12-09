@@ -10,6 +10,7 @@ Data Science student. I like turning data into decisions, and I learn by buildin
 - [Martian Map](https://m000n-o00o.github.io/martian-map/): plan a Marswalk route in Jezero Crater (NASA Space Apps 2026)
 - [Masar Coop](https://m000n-o00o.github.io/masar-coop): a guide for students through the co-op training journey
 - [Haseela](https://m000n-o00o.github.io/haseela-template/): interactive final-exam prep platform, with algorithm visualizers and quizzes. Open [template](https://github.com/m000n-o00o/haseela-template) for other majors and universities
+- [Falcons Esports Benchmark](https://m000n-o00o.github.io/falcons-ewc2026-analysis/dashboard/): what separates winning teams from losing ones in Rocket League at the Esports World Cup 2026, with an interactive dashboard (with Rahma)
 
 ### Tools
 
