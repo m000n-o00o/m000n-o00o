@@ -12,6 +12,9 @@ Data Science student. I like turning data into decisions, and I learn by buildin
 - [Haseela](https://m000n-o00o.github.io/haseela-template/): interactive final-exam prep platform, with algorithm visualizers and quizzes. Open [template](https://github.com/m000n-o00o/haseela-template) for other majors and universities
 - [Falcons Esports Benchmark](https://m000n-o00o.github.io/falcons-ewc2026-analysis/dashboard/): what separates winning teams from losing ones in Rocket League at the Esports World Cup 2026, with an interactive dashboard (with Rahma)
 
+### Coursework
+- [University projects](https://github.com/m000n-o00o/university-projects): selected coursework: Mars Curiosity image classification (Data Modeling) and Saudi Arabia in global esports (Data Visualization)
+
 ### Tools
 
 <p>
@@ -25,6 +28,6 @@ Data Science student. I like turning data into decisions, and I learn by buildin
 </p>
 
 ### Contact
-sarah.alghamdi.ds@gmail.com
+[sarah.alghamdi.ds@gmail.com](mailto:sarah.alghamdi.ds@gmail.com)
 
 <p align="center"><img src="https://raw.githubusercontent.com/m000n-o00o/m000n-o00o/output/snake.svg" alt="Contribution snake"></p>
