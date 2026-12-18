@@ -14,7 +14,7 @@ Data Science student. I like turning data into decisions, and I learn by buildin
 - [Language Practice Journal](https://m000n-o00o.github.io/language-practice-journal/): a 120-day English self-study journal to close the gap between understanding and speaking
 
 ### Coursework
-- [University projects](https://github.com/m000n-o00o/university-projects): selected coursework: Mars Curiosity image classification (Data Modeling) and Saudi Arabia in global esports (Data Visualization)
+- [University projects](https://github.com/m000n-o00o/university-projects): selected coursework: Mars Curiosity image classification (Data Modeling), Saudi Arabia in global esports (Data Visualization), and a Hajj platform enhancement (Software Engineering)
 
 ### Tools
 
